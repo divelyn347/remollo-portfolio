@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b063d"/>
+      <stop offset="50%" stop-color="#4c1d95"/>
+      <stop offset="100%" stop-color="#be185d"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.45" r="0.5">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1b063d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="spotL" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00f5d4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="spotR" x1="1" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#7e22ce"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14072b"/>
+      <stop offset="100%" stop-color="#2e1065"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdd8c4"/>
+      <stop offset="100%" stop-color="#f3b89b"/>
+    </linearGradient>
+    <linearGradient id="micHead" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Backdrop -->
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="270" r="300" fill="url(#halo)"/>
+
+  <!-- Stage Light Beams -->
+  <polygon points="80,0 240,0 560,600 180,600" fill="url(#spotL)"/>
+  <polygon points="720,0 560,0 620,600 240,600" fill="url(#spotR)"/>
+
+  <!-- Geometric Soundwave Arcs -->
+  <circle cx="400" cy="260" r="175" fill="none" stroke="#00f5d4" stroke-width="2.5" stroke-opacity="0.28" stroke-dasharray="14 10"/>
+  <circle cx="400" cy="260" r="225" fill="none" stroke="#f472b6" stroke-width="2" stroke-opacity="0.24"/>
+  <circle cx="400" cy="260" r="275" fill="none" stroke="#c084fc" stroke-width="1.5" stroke-opacity="0.18" stroke-dasharray="8 12"/>
+
+  <!-- Bokeh Orbs -->
+  <circle cx="120" cy="140" r="18" fill="#00f5d4" fill-opacity="0.2"/>
+  <circle cx="680" cy="130" r="24" fill="#fde047" fill-opacity="0.18"/>
+  <circle cx="150" cy="430" r="28" fill="#f472b6" fill-opacity="0.2"/>
+  <circle cx="650" cy="410" r="20" fill="#00f5d4" fill-opacity="0.22"/>
+  <circle cx="220" cy="95" r="8" fill="#ffffff" fill-opacity="0.4"/>
+  <circle cx="585" cy="95" r="10" fill="#ffffff" fill-opacity="0.35"/>
+
+  <!-- Soundwave Equalizer Bars (Left & Right) -->
+  <g fill-opacity="0.85">
+    <rect x="75" y="470" width="12" height="55" rx="6" fill="#00f5d4"/>
+    <rect x="97" y="440" width="12" height="85" rx="6" fill="#f472b6"/>
+    <rect x="119" y="458" width="12" height="67" rx="6" fill="#a855f7"/>
+    <rect x="141" y="425" width="12" height="100" rx="6" fill="#00f5d4"/>
+    <rect x="163" y="465" width="12" height="60" rx="6" fill="#f472b6"/>
+
+    <rect x="625" y="465" width="12" height="60" rx="6" fill="#f472b6"/>
+    <rect x="647" y="425" width="12" height="100" rx="6" fill="#00f5d4"/>
+    <rect x="669" y="458" width="12" height="67" rx="6" fill="#a855f7"/>
+    <rect x="691" y="440" width="12" height="85" rx="6" fill="#f472b6"/>
+    <rect x="713" y="470" width="12" height="55" rx="6" fill="#00f5d4"/>
+  </g>
+
+  <!-- Flowing Back Hair -->
+  <path d="M312 180 Q268 275 275 415 Q340 445 400 445 Q460 445 525 415 Q532 275 488 180 Q445 110 400 110 Q355 110 312 180 Z" fill="url(#hair)"/>
+
+  <!-- Torso / Jacket -->
+  <path d="M275 600 C275 448 315 395 400 395 C485 395 525 448 525 600 Z" fill="url(#jacket)"/>
+  <!-- Inner Top & Necklace -->
+  <path d="M352 400 L400 478 L448 400 Q400 412 352 400 Z" fill="#fdf2f8"/>
+  <path d="M372 408 Q400 434 428 408" fill="none" stroke="#fde047" stroke-width="3"/>
+  <circle cx="400" cy="422" r="4" fill="#fde047"/>
+
+  <!-- Neck & Shadow -->
+  <rect x="376" y="338" width="48" height="72" rx="22" fill="url(#skin)"/>
+  <path d="M376 355 Q400 375 424 355 L424 342 L376 342 Z" fill="#dfa082" fill-opacity="0.5"/>
+
+  <!-- Face -->
+  <ellipse cx="400" cy="256" rx="76" ry="92" fill="url(#skin)"/>
+  <!-- Ears & Pearl Earrings -->
+  <ellipse cx="324" cy="264" rx="11" ry="18" fill="#f3b89b"/>
+  <ellipse cx="476" cy="264" rx="11" ry="18" fill="#f3b89b"/>
+  <circle cx="323" cy="280" r="5" fill="#ffffff"/>
+  <circle cx="477" cy="280" r="5" fill="#ffffff"/>
+
+  <!-- Hair Front & Swept Bangs -->
+  <path d="M322 248 Q326 150 400 144 Q474 150 478 248 Q456 196 408 188 Q365 196 322 248 Z" fill="url(#hair)"/>
+  <path d="M332 232 Q368 184 405 182 Q445 182 470 232 Q442 162 400 162 Q358 162 332 232 Z" fill="#2e1065" fill-opacity="0.6"/>
+
+  <!-- Eyebrows -->
+  <path d="M350 226 Q368 216 386 224" fill="none" stroke="#1e0b3b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M414 224 Q432 216 450 226" fill="none" stroke="#1e0b3b" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Expressive Happy Closed Singing Eyes -->
+  <path d="M352 252 Q368 238 384 252" fill="none" stroke="#1e0b3b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M416 252 Q432 238 448 252" fill="none" stroke="#1e0b3b" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Soft Blush & Nose -->
+  <ellipse cx="356" cy="274" rx="15" ry="9" fill="#f43f8e" fill-opacity="0.28"/>
+  <ellipse cx="444" cy="274" rx="15" ry="9" fill="#f43f8e" fill-opacity="0.28"/>
+  <path d="M400 256 L396 278 Q400 282 405 278" fill="none" stroke="#d99275" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Singing Mouth -->
+  <ellipse cx="400" cy="304" rx="18" ry="13" fill="#be185d"/>
+  <path d="M385 301 Q400 296 415 301" fill="#ffffff"/>
+
+  <!-- Arm & Hand Holding Wireless Microphone -->
+  <path d="M510 595 Q520 490 485 415" fill="none" stroke="#db2777" stroke-width="46" stroke-linecap="round"/>
+  <!-- Microphone -->
+  <g transform="translate(458, 305) rotate(22)">
+    <!-- Handle -->
+    <rect x="-11" y="34" width="22" height="95" rx="10" fill="#1e1b4b" stroke="#00f5d4" stroke-width="2.5"/>
+    <rect x="-7" y="65" width="14" height="6" rx="3" fill="#ec4899"/>
+    <!-- Mic Grille -->
+    <circle cx="0" cy="18" r="24" fill="url(#micHead)" stroke="#1e1b4b" stroke-width="3"/>
+    <line x1="-22" y1="18" x2="22" y2="18" stroke="#475569" stroke-width="3"/>
+    <line x1="-18" y1="9" x2="18" y2="9" stroke="#64748b" stroke-width="2"/>
+    <line x1="-18" y1="27" x2="18" y2="27" stroke="#64748b" stroke-width="2"/>
+  </g>
+  <!-- Hand -->
+  <ellipse cx="464" cy="396" rx="22" ry="20" fill="url(#skin)"/>
+
+  <!-- Floating Musical Notes -->
+  <g font-family="sans-serif" font-weight="bold">
+    <text x="155" y="190" fill="#fde047" font-size="48">♪</text>
+    <text x="600" y="205" fill="#00f5d4" font-size="52">♫</text>
+    <text x="215" y="330" fill="#f472b6" font-size="38">♩</text>
+    <text x="585" y="340" fill="#fde047" font-size="40">♪</text>
+    <text x="115" y="280" fill="#c084fc" font-size="30">✦</text>
+    <text x="665" y="275" fill="#00f5d4" font-size="32">✦</text>
+  </g>
+</svg>

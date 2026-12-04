@@ -1,0 +1,484 @@
+{% extends "portfolio/base.html" %}
+{% load static %}
+
+{% block content %}
+<!-- ============================================ -->
+<!-- 1. HERO SECTION (Purple-Magenta Inspo)       -->
+<!-- ============================================ -->
+<section class="hero-section" id="hero">
+  <!-- Decorative subtle grid & floating 3D-like accents -->
+  <div class="hero-grid-overlay"></div>
+  <div class="floating-star star-1">✦</div>
+  <div class="floating-star star-2">✦</div>
+
+  <div class="container hero-container">
+    <div class="hero-content">
+      <div class="hero-kicker">
+        <span class="kicker-dot"></span>
+        <span>{{ school }} &bull; BSCS</span>
+      </div>
+
+      <h1 class="hero-title">
+        HELLO!<br>
+        I'M <span class="hero-name-highlight">{{ first_name|upper }}</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        {{ tagline }}
+      </p>
+
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-pink-pill">
+          <span>Contact Me</span>
+          <i data-feather="arrow-right"></i>
+        </a>
+        <a href="#skills" class="btn btn-outline-light">
+          <span>Core Skills</span>
+        </a>
+        <a href="#gallery" class="btn btn-outline-light">
+          <span>View Gallery</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-portrait-stage">
+        <div class="portrait-aura-circle"></div>
+
+        <!-- Floating 3D-inspired Glossy Badges like Canva Inspo -->
+        <div class="glossy-bubble bubble-heart" title="Creative Explorer">
+          <span>💜</span>
+        </div>
+        <div class="glossy-bubble bubble-code" title="BSCS Student">
+          <span>&lt;/&gt;</span>
+        </div>
+        <div class="glossy-bubble bubble-music" title="Music &amp; Dance">
+          <span>🎵</span>
+        </div>
+
+        <div class="portrait-arch-frame">
+          <img src="{% static 'images/formal_profile.jpg' %}" alt="Divelyn C. Remollo - Official Profile" class="hero-profile-img">
+        </div>
+
+        <div class="hero-nameplate">
+          <strong>{{ name }}</strong>
+          <span>BSCS Student</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- 2. ABOUT ME SECTION (Pastel Blush-Lavender)  -->
+<!-- ============================================ -->
+<section class="section about-section" id="about">
+  <div class="container">
+    <div class="about-inspo-layout">
+      <div class="about-text-column">
+        <h2 class="editorial-title dark-title">About Me</h2>
+        <p class="about-lead">
+          {{ about_intro }}
+        </p>
+        <p class="about-body">
+          {{ about_goal }}
+        </p>
+
+        <div class="about-cta-row">
+          <a href="#contact" class="btn btn-pink-pill">
+            <span>Contact Me</span>
+          </a>
+          <div class="about-school-pill">
+            <i data-feather="award"></i>
+            <span>BS Computer Science Student</span>
+          </div>
+        </div>
+
+        <div class="about-mini-facts">
+          <div class="mini-fact">
+            <span class="fact-label">Degree</span>
+            <span class="fact-value">BS in Computer Science</span>
+          </div>
+          <div class="mini-fact">
+            <span class="fact-label">Focus</span>
+            <span class="fact-value">Programming &amp; Web Design</span>
+          </div>
+          <div class="mini-fact">
+            <span class="fact-label">Mindset</span>
+            <span class="fact-value">Analytical + Creative</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-visual-column">
+        <div class="about-collage-card">
+          <div class="collage-top-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="collage-url">divelyn.remollo / bscs</span>
+          </div>
+          <div class="collage-grid">
+            <div class="collage-main-photo">
+              <img src="{% static 'images/campus_life.jpg' %}" alt="Divelyn Campus Life">
+              <span class="photo-chip">Campus Life</span>
+            </div>
+            <div class="collage-side-stack">
+              <div class="collage-sub-photo">
+                <img src="{% static 'images/computer_lab.jpg' %}" alt="Divelyn in Computer Lab">
+                <span class="photo-chip">Tech Lab</span>
+              </div>
+              <div class="collage-quote-tile">
+                <span class="sparkle-icon">✦</span>
+                <p>&ldquo;Thriving on curiosity, creativity, and continuous growth.&rdquo;</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- 3. CORE SKILLS SECTION (Deep Purple + Neon)  -->
+<!-- ============================================ -->
+<section class="section skills-section" id="skills">
+  <!-- Decorative Circuit Lines SVG (Matching Inspo Center Card) -->
+  <svg class="circuit-decor circuit-left" viewBox="0 0 180 420" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M0 40H65L95 70H145" stroke="#00f5d4" stroke-width="2" stroke-opacity="0.6"/>
+    <circle cx="148" cy="70" r="4" fill="#00f5d4"/>
+    <path d="M0 110H45L80 145H130" stroke="#ff2a85" stroke-width="2" stroke-opacity="0.6"/>
+    <circle cx="133" cy="145" r="4" fill="#ff2a85"/>
+    <path d="M0 240H70L100 210H160" stroke="#a855f7" stroke-width="2" stroke-opacity="0.7"/>
+    <circle cx="163" cy="210" r="4" fill="#a855f7"/>
+    <path d="M0 320H50L90 360H140" stroke="#00f5d4" stroke-width="2" stroke-opacity="0.5"/>
+    <circle cx="143" cy="360" r="4" fill="#00f5d4"/>
+  </svg>
+
+  <svg class="circuit-decor circuit-right" viewBox="0 0 180 420" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M180 60H115L85 90H35" stroke="#ff2a85" stroke-width="2" stroke-opacity="0.6"/>
+    <circle cx="32" cy="90" r="4" fill="#ff2a85"/>
+    <path d="M180 150H130L95 185H45" stroke="#00f5d4" stroke-width="2" stroke-opacity="0.6"/>
+    <circle cx="42" cy="185" r="4" fill="#00f5d4"/>
+    <path d="M180 270H110L80 240H25" stroke="#a855f7" stroke-width="2" stroke-opacity="0.7"/>
+    <circle cx="22" cy="240" r="4" fill="#a855f7"/>
+    <path d="M180 350H120L85 385H40" stroke="#ff2a85" stroke-width="2" stroke-opacity="0.5"/>
+    <circle cx="37" cy="385" r="4" fill="#ff2a85"/>
+  </svg>
+
+  <div class="container skills-inner">
+    <div class="skills-title-wrap">
+      <span class="cyan-bracket">[</span>
+      <h2 class="editorial-title light-title">Core Skills</h2>
+      <span class="cyan-bracket">]</span>
+    </div>
+
+    <!-- TECHNICAL & OFFICE SKILLS -->
+    <div class="skills-group-block">
+      <h3 class="skills-group-heading">TECHNICAL &amp; OFFICE SKILLS</h3>
+
+      <div class="inspo-skills-grid technical-grid">
+        {% for skill in technical_skills %}
+        <div class="inspo-skill-tile {% if forloop.counter == 1 %}tile-pink{% else %}tile-violet{% endif %}" title="{{ skill.description }}">
+          <div class="tile-icon-box">
+            {% if skill.icon == 'computer' %}
+              <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
+                <rect x="7" y="9" width="34" height="23" rx="3" stroke="#fff" stroke-width="3"/>
+                <path d="M3 36H45" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+                <rect x="13" y="15" width="22" height="11" rx="1.5" fill="#fff" fill-opacity="0.25"/>
+              </svg>
+            {% elif skill.icon == 'code' %}
+              <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
+                <rect x="6" y="8" width="36" height="32" rx="4" stroke="#fff" stroke-width="2.8"/>
+                <path d="M6 16H42" stroke="#fff" stroke-width="2.5"/>
+                <path d="M18 24L13 28.5L18 33M30 24L35 28.5L30 33M26 22L22 35" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            {% elif skill.icon == 'layout' %}
+              <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
+                <text x="24" y="11" text-anchor="middle" fill="#fff" font-size="8" font-weight="800" font-family="sans-serif">HTML</text>
+                <path d="M10 14H38L35.4 40L24 43.5L12.6 40L10 14Z" fill="#fff"/>
+                <path d="M17 20H31L30.4 24.5H20.5L20.9 28.5H30L29.1 36.5L24 38L18.9 36.5L18.5 32.5H22.2L22.5 34.4L24 34.9L25.5 34.4L25.9 31.3H17.9L17 20Z" fill="#4c1d95"/>
+              </svg>
+            {% elif skill.icon == 'palette' %}
+              <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
+                <rect x="8" y="8" width="32" height="32" rx="4" fill="#fff"/>
+                <rect x="11" y="11" width="16" height="16" rx="2" fill="#4c1d95"/>
+                <text x="19" y="23" text-anchor="middle" fill="#fff" font-size="11" font-weight="800" font-family="sans-serif">W</text>
+                <path d="M30 16H36M30 22H36M14 32H34M14 36H28" stroke="#4c1d95" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            {% else %}
+              <svg viewBox="0 0 48 48" width="42" height="42" fill="none">
+                <path d="M9 12L17 36L24 19L31 36L39 12" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            {% endif %}
+          </div>
+          <h4 class="tile-title">{{ skill.name }}</h4>
+          <p class="tile-hover-desc">{{ skill.description }}</p>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+
+    <!-- SOFT & CREATIVE SKILLS -->
+    <div class="skills-group-block" style="margin-top: 3.5rem;">
+      <h3 class="skills-group-heading">SOFT &amp; CREATIVE SKILLS</h3>
+
+      <div class="inspo-skills-grid soft-grid">
+        {% for skill in soft_skills %}
+        <div class="inspo-skill-tile {% if forloop.counter == 1 %}tile-pink{% else %}tile-violet{% endif %}" title="{{ skill.description }}">
+          <div class="tile-icon-box">
+            <i data-feather="{{ skill.icon }}"></i>
+          </div>
+          <h4 class="tile-title">{{ skill.name }}</h4>
+          <p class="tile-hover-desc">{{ skill.description }}</p>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- 4. TOOLKIT SECTION (Light Blush + Official SVGs) -->
+<!-- ============================================ -->
+<section class="section toolkit-section" id="toolkit">
+  <div class="container">
+    <div class="section-header-inspo">
+      <span class="inspo-kicker-tag">Applications &amp; Software</span>
+      <h2 class="editorial-title dark-title">Tech &amp; Office Toolkit</h2>
+      <p class="section-sub-dark">Accurate, recognizable tools and technologies I use for coding, web design, and documentation.</p>
+    </div>
+
+    <div class="toolkit-grid">
+      {% for tool in toolkit %}
+      <div class="tool-card">
+        <div class="tool-icon-wrapper">
+          {% include "portfolio/toolkit_icons.html" with icon_name=tool.icon %}
+        </div>
+        <h4 class="tool-name">{{ tool.name }}</h4>
+        <span class="tool-type">{{ tool.type }}</span>
+        <span class="tool-category-badge">{{ tool.category }}</span>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- 5. INTERESTS & HOBBIES (2x2 White Cards in Purple Frame like Inspo) -->
+<!-- ============================================ -->
+<section class="section hobbies-section" id="hobbies">
+  <div class="container">
+    <div class="section-header-inspo">
+      <div class="wavy-accent">〰️ ✦ 〰️</div>
+      <h2 class="editorial-title dark-title">Interests &amp; Hobbies</h2>
+      <p class="section-sub-dark">Exploring technology, cooking, dancing, and singing — where curiosity meets joy.</p>
+    </div>
+
+    <div class="hobbies-purple-frame">
+      <div class="hobbies-2x2-grid">
+        <!-- 1. Exploring Technology -->
+        <div class="hobby-white-card">
+          <div class="hobby-visual-box">
+            <img src="{% static 'images/hobby_tech.jpg' %}" alt="Exploring Technology Illustration" class="hobby-photo">
+            <span class="hobby-corner-icon"><i data-feather="cpu"></i></span>
+          </div>
+          <div class="hobby-card-footer">
+            <h3>Exploring Technology</h3>
+            <p>I love discovering new tools, apps, and tech trends, and learning how computers and systems work behind the scenes.</p>
+          </div>
+        </div>
+
+        <!-- 2. Cooking -->
+        <div class="hobby-white-card">
+          <div class="hobby-visual-box">
+            <img src="{% static 'images/hobby_cooking.jpg' %}" alt="Cooking Illustration" class="hobby-photo">
+            <span class="hobby-corner-icon"><i data-feather="coffee"></i></span>
+          </div>
+          <div class="hobby-card-footer">
+            <h3>Cooking</h3>
+            <p>I enjoy preparing meals and trying different kinds of food, treating cooking as a fun space to experiment and create.</p>
+          </div>
+        </div>
+
+        <!-- 3. Dancing -->
+        <div class="hobby-white-card">
+          <div class="hobby-visual-box">
+            <img src="{% static 'images/hobby_dancing.jpg' %}" alt="Dancing Illustration" class="hobby-photo">
+            <span class="hobby-corner-icon"><i data-feather="activity"></i></span>
+          </div>
+          <div class="hobby-card-footer">
+            <h3>Dancing</h3>
+            <p>Dancing brings me joy and serves as a natural outlet for energy, confidence, and self-expression.</p>
+          </div>
+        </div>
+
+        <!-- 4. Singing -->
+        <div class="hobby-white-card">
+          <div class="hobby-visual-box">
+            <img src="{% static 'images/hobby_singing.svg' %}" alt="Singing Illustration" class="hobby-photo">
+            <span class="hobby-corner-icon"><i data-feather="music"></i></span>
+          </div>
+          <div class="hobby-card-footer">
+            <h3>Singing</h3>
+            <p>I enjoy singing during my free time to unwind and express myself through music.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- 6. ALL 6 PHOTOS SHOWCASE GALLERY             -->
+<!-- ============================================ -->
+<section class="section gallery-section" id="gallery">
+  <div class="container">
+    <div class="section-header-inspo">
+      <span class="inspo-kicker-tag">Visual Portfolio</span>
+      <h2 class="editorial-title dark-title">Moments &amp; Gallery</h2>
+      <p class="section-sub-dark">All 6 featured snapshots from academic life, tech labs, campus events, and personal style.</p>
+    </div>
+
+    <div class="gallery-filters">
+      <button class="filter-btn active" data-filter="all">All Photos</button>
+      <button class="filter-btn" data-filter="Academic">Academic</button>
+      <button class="filter-btn" data-filter="Tech &amp; Lab">Tech &amp; Lab</button>
+      <button class="filter-btn" data-filter="Campus">Campus</button>
+      <button class="filter-btn" data-filter="Creative">Creative</button>
+      <button class="filter-btn" data-filter="Lifestyle">Lifestyle</button>
+    </div>
+
+    <div class="gallery-grid">
+      {% for item in gallery_photos %}
+      <div class="gallery-card" data-category="{{ item.category }}">
+        <div class="gallery-img-wrap">
+          <img src="{% static item.image %}" alt="{{ item.title }}" loading="lazy" class="gallery-thumbnail">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">{{ item.tag }}</span>
+            <button class="gallery-zoom-btn"
+                    data-img="{% static item.image %}"
+                    data-title="{{ item.title }}"
+                    data-tag="{{ item.tag }}"
+                    data-desc="{{ item.description }}"
+                    aria-label="View photo in full screen">
+              <i data-feather="maximize-2"></i>
+            </button>
+          </div>
+        </div>
+        <div class="gallery-card-body">
+          <div class="gallery-card-meta">
+            <span class="gallery-cat">{{ item.category }}</span>
+            <span class="gallery-tag-pill">{{ item.tag }}</span>
+          </div>
+          <h4 class="gallery-item-title">{{ item.title }}</h4>
+          <p class="gallery-item-caption">{{ item.caption }}</p>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- 7. CONTACT SECTION (Django + SQLite Form)    -->
+<!-- ============================================ -->
+<section class="section contact-section" id="contact">
+  <div class="container">
+    <div class="section-header-inspo">
+      <span class="inspo-kicker-tag light-kicker">Get In Touch</span>
+      <h2 class="editorial-title light-title">Contact Me</h2>
+      <p class="section-sub-light">Have a collaboration idea, tech inquiry, or message? Send it directly below.</p>
+    </div>
+
+    {% if messages %}
+    <div class="messages-container">
+      {% for message in messages %}
+      <div class="alert alert-{{ message.tags }}">
+        <i data-feather="check-circle"></i>
+        <span>{{ message }}</span>
+      </div>
+      {% endfor %}
+    </div>
+    {% endif %}
+
+    <div class="contact-grid">
+      <div class="contact-info-panel">
+        <span class="info-chip">BSCS STUDENT</span>
+        <h3>Let's Connect!</h3>
+        <p class="info-intro">I am eager to learn, collaborate on web projects, and connect with fellow tech enthusiasts.</p>
+
+        <div class="info-items">
+          <div class="info-item">
+            <div class="info-icon"><i data-feather="user"></i></div>
+            <div>
+              <span class="info-label">Name</span>
+              <span class="info-val">Divelyn C. Remollo</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i data-feather="book-open"></i></div>
+            <div>
+              <span class="info-label">Program</span>
+              <span class="info-val">BS in Computer Science (BSCS)</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i data-feather="map-pin"></i></div>
+            <div>
+              <span class="info-label">Location</span>
+              <span class="info-val">Candawaga, Sicud, Rizal, Palawan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-panel">
+        <div id="contactFormFeedback" class="form-feedback-alert" style="display: none;"></div>
+
+        <form id="contactForm" action="{% url 'contact_submit' %}" method="POST" class="inspo-form">
+          {% csrf_token %}
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="id_name">Your Name <span class="req">*</span></label>
+              {{ form.name }}
+              <span class="field-error" id="error_name"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="id_email">Email Address <span class="req">*</span></label>
+              {{ form.email }}
+              <span class="field-error" id="error_email"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="id_subject">Subject <span class="req">*</span></label>
+            {{ form.subject }}
+            <span class="field-error" id="error_subject"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="id_message">Message <span class="req">*</span></label>
+            {{ form.message }}
+            <span class="field-error" id="error_message"></span>
+          </div>
+
+          <button type="submit" class="btn btn-pink-pill btn-submit" id="submitBtn">
+            <span class="btn-text">
+              <i data-feather="send"></i>
+              <span>Send Message</span>
+            </span>
+            <span class="btn-spinner" style="display: none;">
+              <span class="spinner-circle"></span>
+              <span>Sending...</span>
+            </span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
